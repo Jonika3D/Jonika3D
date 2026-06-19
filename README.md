@@ -22,13 +22,11 @@ I enjoy building practical technical projects that connect software and hardware
 - C / C++
 - Python
 - MicroPython
-- Arduino
-- Embedded C
+- Embedded C / C++
 
 ### Hardware & Embedded
 - Raspberry Pi Pico
 - Arduino
-- ESP32 / ESP8266
 - STM32
 - Sensors & Actuators
 - Serial Communication
@@ -54,6 +52,7 @@ I'm currently improving my skills in:
 - CAD and mechanical prototyping
 - Sensor data processing
 - Automation and control systems
+- improving skills in Rust
 
 ---
 
@@ -72,17 +71,9 @@ Some of my projects are university-related, while others are personal experiment
 
 ---
 
-## 🎯 Goal
-
-My goal is to understand technical systems from both the software and hardware side — and to turn ideas into real, working prototypes.
-
-I use GitHub to document my progress, organize my projects, and continuously improve my development workflow.
-
----
-
 ## 📫 Contact
 
 You can reach me via GitHub or connect with me here:
 
-- GitHub: [@your-username](https://github.com/your-username)
-- Email: your-email@example.com
+- GitHub: ...(https://github.com/your-username)
+- Email: ...
